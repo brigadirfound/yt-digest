@@ -1,5 +1,7 @@
 # yt-digest
 
+![yt-digest](assets/cover.jpg)
+
 [![Tests](https://github.com/brigadirfound/yt-digest/actions/workflows/ci.yml/badge.svg)](https://github.com/brigadirfound/yt-digest/actions/workflows/ci.yml)
 
 Лёгкая CLI-утилита на Python для массовой выгрузки расшифровок YouTube-роликов по ссылкам, файлу со списком или поисковым запросам (с фильтрацией по просмотрам и сортировкой).
